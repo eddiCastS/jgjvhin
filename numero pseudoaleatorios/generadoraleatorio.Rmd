@@ -1,0 +1,24 @@
+num_puntos <- 100000
+dentro_circulo <- 0
+
+for (i in 1:num_puntos) {
+  x <- runif(1, -1, 1)
+  y <- runif(1, -1, 1)
+  
+  if (x^2 + y^2 <= 1) {
+    dentro_circulo <- dentro_circulo + 1
+  }
+}
+
+pi_aprox <- 4 * dentro_circulo / num_puntos
+cat("Número de puntos generados:", num_puntos, "\n")
+cat("Número de puntos dentro del círculo:", dentro_circulo, "\n")
+cat("Aproximación de π con Monte Carlo:", pi_aprox, "\n")
+
+
+
+
+
+
+
+

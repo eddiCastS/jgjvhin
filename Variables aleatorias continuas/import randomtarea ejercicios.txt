@@ -1,0 +1,7 @@
+import random
+
+# Generar un número aleatorio entre -1000 y 1000
+numero = random.randint(-1000, 1000)
+
+# Mostrar el número en la consola
+print("Número aleatorio generado:", numero)
